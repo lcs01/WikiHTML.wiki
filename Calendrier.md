@@ -1,0 +1,18 @@
+                                           Calendrier Html 
+
+
+    <div class="calendrier couleur2">
+                    <p> Calendrier </p>
+                    <input type="date">
+                    <img id="imgCalendrier">
+                    
+                </div
+
+
+<p>Date : <input type="text" value="" name="date" id="champ_date" size="12" maxlength="10"></p>
+<div id="calendarMain"></div>
+<script type="text/javascript">
+//<![CDATA[
+calInit("calendarMain", "", "champ_date", "jsCalendar", "day", "selectedDay");
+//]]>
+</script>
