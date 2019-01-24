@@ -1,480 +1,204 @@
 ******Balise HTML******
-******Description******
-******Fin******
-******Attribut******
-******1 <!doctype>******
-******Numéro de version du langage HTML utilisé.******
-******N******
- 
-******<!-- -->******
-******Commentaire.******
-******N******
- 
-******<abbr>******
-******Abréviation.******
-******O******
- 
-******<acronym>******
-******Acronyme.******
-******O******
- 
-******<address>******
-******URL sous forme textuel, sans utilisation de lien hypertexte (italique).******
-******O******
- 
-******<a>******
-******Création d'une ancre pour liens hypertexte.******
-******O******
-******href="http://..." : Hyperlien vers une page Web.******
-******href="ftp://..." : Hyperlien vers une adresse FTP.******
-******href="telnet://..." : Hyperlien vers une adresse TelNet.******
-******href="mailto:nom@domaine.com" : Hyperlien vers l'e-mail de nom@domaine.com.******
-******href="nomdefichier" : Hyperlien vers un fichier local, si le fichier ne peut pas être affiché dans le navigateur, le fichier sera téléchargé.******
-******<applet>******
-******Insertion d'un applet Java. (déconseillé)******
-******O******
- 
-******<area>******
-******Permet de définir une zone cliquable dans la page.******
-******N******
- 
-******<b>******
-******Gras.******
-******O******
- 
-******<base>******
-******Définition de l'URL de la page HTML exploité en cas d'erreur de transmission.******
-******N******
- 
-******<basefont>******
-******Définit la taille par défaut des caractères. (déconseillé)******
-******N******
-******size=x : La taille par défaut des caractères sera de x.******
-******<bdo>******
-******Changement de direction impossible.******
-******O******
- 
-******<bgsound>******
-******Insertion d'un fichier audio au format WAV ou MID (I.E. seulement).******
-******N******
-******src="fichierson" : emplacement et nom du fichier son.******
-******<big>******
-******La taille de la police est augmenté de 1 point.******
-******O******
- 
-******<blink>******
-******Clignotement du texte (N.N. seulement).******
-******O******
- 
-******<blockquote>******
-******Petite marge à gauche.******
-******O******
- 
-******<body>******
-******Encadre le corps d'un fichier HTML.******
-******O******
-******bgcolor="couleur" : Couleur qui sera utilisé pour l'arrière plan.******
-******background="fichierimage" : Image d'arrière-plan (BMP, JPG ou GIF).******
-******link="couleur" : Couleur des liens.******
-******alink="couleur" : Couleur des liens déjà exploités.******
-******vlink="couleur" : Couleur des liens lors du clic.******
-******<br>******
-******Saut de ligne.******
-******N******
-******clear="left|right|all" : Le texte ou l'image suivante est décalé vers le bas, jusqu'à ce qu'il n'y ait plus d'élément de formatage à gauche|à droite|à gauche et à droite.******
-******<button>******
-******Bouton dans un formulaire (I.E. seulement).******
-******O******
- 
-******<caption>******
-******Titre de tableau.******
-******O******
-******align="left|center|right" : Alignement du titre à gauche|centré|à droite.******
-******<center>******
-******Centrage. (déconseillé)******
-******O******
- 
-******<cite>******
-******Citation (italique).******
-******O******
- 
-******<code>******
-******Code source.******
-******O******
- 
-******<col>******
-******Définition d'une colonne d'un tableau (I.E. seulement).******
-******N******
- 
-******<colgroup>******
-******Regroupement de colonnes dans un tableau (I.E. seulement).******
-******F******
- 
-******<commment>******
-******Commentaire (I.E. seulement).******
-******O******
- 
-******<dd>******
-******Définition d'un terme de glossaire (retrait) (encadré par <dl>).******
-******F******
- 
+HTML (HyperText Markup Language) est un langage descriptif utilisé pour structurer le contenu d'une page (ses textes, ses images, ses liens, etc.).
 
-******<del>******
-******Information sur le document HTML.******
-******O******
- 
-******<dfn>******
-******Texte sous forme logique. (déconseillé)******
-******O******
- 
-******<dir>******
-******Liste à plusieurs dimensions.******
-******O******
- 
-******<div>******
-******Implémente une feuille de style par bloc entier.******
-******O******
-******id="[nom]" : Identifiant.******
-******class="[nom]" : Classe.******
-******<dl>******
-******Structure d'un glossaire (encadre la balise <dt> et la balise <dd>).******
-******O******
- 
-******<dt>******
-******Elément d'un glossaire (encadré par la balise <dl>).******
-******F******
- 
-******<em>******
-******Emphase (italique).******
-******O******
- 
-******<embed>******
-******Insertion d'application multimédia.******
-******N******
- 
-******<fieldset>******
-******Regroupement de zone dans les formulaires.******
-******O******
- 
-******<font>******
-******Définition du texte. (déconseillé)******
-******O******
-******size=x : Caractère de taille x (x compris entre 1 et 7).******
-******size=+x|-x : Augmenter|Réduire la taille de caractère de x.******
-******color="couleur" : définit la couleur du texte.******
-******<form>******
-******Insertion d'un formulaire (encadre les balises <input>, <textarea>, <select> et <option>).******
-******O******
-******action="..." : Pour l'envoi par e-mail, remplacer ... par l'e-mail.******
-******method="..." : Pour l'envoi par e-mail, remplacer... par "post".******
-******<frame>******
-******Insertion d'une nouvelle frame 'encadré par la balise <frameset>.******
-******N******
- 
-******<frameset>******
-******Fichier d'index pour les frames, remplace la balise <body> (encadre la balise <frame>).******
-******O******
- 
-******<h1>******
-******Titre de niveau 1.******
-******O******
-******align="center|left|right" : Titre centré|aligné à gauche|aligné à droite.******
+Un document HTML est un fichier texte qui contient des balises (ou tag en anglais). Ces balises doivent être utilisées d'une certaine façon pour décrire correctement la structure du document. Les balises indiquent au navigateur comment afficher le document, certaines balises permettent d'intégrer différents médias comme des images, des vidéos ou des musiques parmi le texte de la page.
 
-******<h2>******
-******Titre de niveau 2.******
-******O******
-******align="center|left|right" : Titre centré|aligné à gauche|aligné à droite.******
+Le navigateur n'affiche pas les balises telles quelles. Lorsqu'un utilisateur visite une page web, son navigateur analyse (ou parse en anglais) le document et l'interprète afin d'afficher la page web correctement. Par exemple, si le document contient une balise <img>, le navigateur chargera l'image associée et affichera l'image à la place de la balise HTML.
+La syntaxe des balises
+Section
 
-******<h3>******
-******Titre de niveau 3.******
-******O******
-******align="center|left|right" : Titre centré|aligné à gauche|aligné à droite.******
+Les balises HTML respectent une syntaxe simple et stricte :
 
-******<h4>******
-******Titre de niveau 4.******
-******O******
-******align="center|left|right" : Titre centré|aligné à gauche|aligné à droite.******
+    Un chevron ouvrant (<)
+    Le nom de la balise
+    Des attributs (optionnels). Un espace, suivi du nom de l'attribut, d'un signe égal (=) et d'une valeur entre doubles quotes ("").
+    Un chevron fermant (>)
 
-******<h5>******
-******Titre de niveau 5.******
-******O******
-******align="center|left|right" : Titre centré|aligné à gauche|aligné à droite.******
+Voici quelques exemples :
 
-******<h6>******
-******Titre de niveau 6.******
-******O******
-******align="center|left|right" : Titre centré|aligné à gauche|aligné à droite.******
+    <article>
+    <meta charset="utf-8">
+    <img src="monImage.png" alt="">
 
-******<head>******
-******En-tête d'un fichier HTML (encadre les balises <title>, <meta> et <base>).******
-******O******
- 
-******<hr>******
-******Barre horizontale******
-******N******
-******align="center|left|right" : Barre centré|aligné à gauche|aligné à droite.******
-******width=x%|y : Trait large de x pourcent|y pixels.******
-******size=x : Hauteur du trait en pixels.******
-******color="couleur" : Couleur de la barre (I.E. seulement).******
-******noshade : Pas d'affichage ombré.******
+Les éléments HTML
+Section
 
-******<html>******
-******Obligatoire au début et à la fin du fichier HTML.******
-******O******
- 
+Généralement, les balises fonctionnent par paires. La première balise est la balise ouvrante et la seconde est la balise fermante. Une balise fermante doit avoir le même nom que la balise ouvrante correspondante. De plus, une balise fermante doit contenir une barre oblique entre le chevron initial et le nom de la balise. Ainsi, si <p> est une balise ouvrante, </p> sera la balise fermante correspondante.
 
-******<i>******
-******Italique.******
-******O******
- 
-******<iframe>******
-******Cadre local (I.E. seulement).******
-******O******
- 
-******<img>******
-******Insertion d'une image.******
-******N******
-******src="nomdefichier" : emplacement et nom du fichier image (format bmp, jpg, gif).******
-******align="top|middle|bottom|left|right" : aligner l'image en haut|au milieu|en bas|à gauche|à droite.******
-******width=x : largeur de x pixels.******
-******height=y : hauteur de y pixels.******
-******border=x : bordure de x pixels.******
-******alt="texte" : affiche ce texte lorsque l'image n'est pas affichable ou lorsque la souris reste pointée dessus.******
+Un élément HTML se compose d'une balise ouvrante, d'un contenu textuel et d'une balise fermante :
 
-******<input>******
-******Nouvelle élément dans un formulaire.******
-******N******
-******type="submit|reset|radio|checkbox : définit le type de l'élément : bouton "ENVOYER"|bouton "EFFACER"|case d'option|case à cocher. Pour tous ces types, l'attribut value est obligatoire. Pour radio et checkbox, l'attribut name est obligatoire.******
-******value="texte" : texte à afficher dans la case ou la zone de texte.******
-******name="NomDeLélément" : nom donné à l'élément, chaque radio ou checkbox appartenant au même groupe doivent possédé le même name, mais un value différent.******
-******size=x : longueur x d'un champs de saisie d'une ligne, (pour le champ de saisie, seuls les attributs size, name et maxlenght sont demandés.******
-******maxlenght=y : longueur maximal d'un champ de saisie d'une ligne.******
+The basic syntax of HTML tags
 
-******<ins>******
-******Fournit des informations sur le document.******
-******O******
- 
-******<isindex>******
-******Définition d'un fichier de recherche (script CGI). (déconseillé)******
-******N******
- 
-******<kbd>******
-******Texte type "machine à écrire".******
-******O******
- 
-******<label>******
-******Extension de la balise <form> (I.E. seulement).******
-******O******
- 
-******<layer>******
-******Définition des couches (N.N. seulement).******
-******O******
- 
-******<legend>******
-******Légende de tableau.******
-******O******
- 
-******<li>******
-******Elément d'une liste (encadré par la balise <ul> ou la balise <ol>).******
-******O******
- 
-******<link>******
-******Lien indépendant du média.******
-******N******
- 
-******<map>******
-******Définit une zone cliquable.******
-******fin O******
- 
-******<marquee>******
-******Texte défilant (I.E. seulement).******
-******fin O******
- 
-******<menu>******
-******Liste de type menu. (déconseillé)******
-******fin O******
- 
-******<meta>******
-******Information sur la page HTML.******
-******fin N******
-******attribut:******
-******name="description|keywords|author" : la description|les mots-clés|l'auteur seront indiqués dans l'attribut content.******
-******http-equiv="refresh" : provoque le chargement de la page indiqué dans l'attribut url après x secondes indiqués dans l'attribut content. Si url est omis, la même page est rechargée.******
-******content="nombre ou texte" : voir ci-dessus.******
-******url="fichier" : voir l'attribut http-equiv.******
+La rigidité des conventions pour la fermeture des balises est utile afin de pouvoir imbriquer différents éléments les uns dans les autres :
 
-******<nextid>******
-******Indique le document suivant.******
-******N******
- 
-******<nobr>******
-******Pas de passage automatique à la ligne sauf avec la balise <wbr>.******
-******O******
- 
-******<noembed>******
-******Encadre les éléments qui seront interprété si les applications multimédia ne sont pas acceptés par le navigateur.******
-******O******
- 
-******<noframes>******
-******Encadre les éléments qui seront interprétés si les frames ne sont pas accepté par la navigateur.******
-******O******
- 
-******<noscript>******
-******Encadre les éléments qui seront interprété si les scripts ne sont pas acceptés par le navigateur.******
-******O******
- 
-******<object>******
-******Insertion d'objet (multimédia, applet Java...).******
-******O******
- 
+<p>
+  Voici le début du paragraphe
+    <strong>
+      ici un texte important au sein du paragraphe
+    </strong>
+  et là, la fin du paragraphe.
+</p>
 
-******<ol>******
-******Liste numérotée (encadre la balise <li>).******
-******O******
- 
-******<option>******
-******Nouvelle entrée dans une liste de choix.******
-******N******
- 
-******<p>******
-******Début d'un paragraphe, saute 2 lignes.******
-******F******
-******align="center|left|right" : Paragraphe centré|aligné à gauche|aligné à droite.******
-******<param>******
-******Paramètre d'un objet inséré.******
-******O******
- 
-******<pre>******
-******Texte pré-formaté avec une police non-proportionnelle.******
-******fin O******
- 
-******<q>******
-******Citation longue.******
-******fin O******
- 
-******<s>******
-******Texte barré.******
-******fin O******
- 
-******<samp>******
-******Exemple en italique.******
-******fin O******
- 
-******<script>******
-******Insertion d'un script******
-******fin O******
-******language="javascript|vbscript" : Langage utilisé pour le script.******
+Bonne pratique : Si vous omettez les balises fermantes, le navigateur aura les coudées franches pour déterminer comment clôturer un élément. Ces règles sont bien définies mais souvent contre-intuitives (donc difficiles à deviner). Afin de vous épargner des pertes de temps à venir, préférez fermer les éléments.
+Les balises HTML
+Section
 
-******<select>******
-******Liste de choix (encadre la balise <option> et encadré par la balise <form>).******
-******fin O******
- 
-******<small>******
-******Réduit la taille des caractères de 1 point.******
-******fin O******
- 
-******<span>******
-******Implémente une feuille de style.******
-******fin O******
-******id="[nom]" : Identifiant.******
-******class="[nom]" : Classe.******
+HTML contient environ 140 balises qui fournissent au navigateur des indications sur le sens d'un élément, son interprétation ou son affichage. Entre autres choses, les balises permettent de fournir des méta-données pour le document HTML, de mettre en avant certaines phrases, d'ajouter des fichiers multimédias ou de gérer des formulaires en ligne.
 
-******<strike>******
-******Texte barré. (déconseillé)******
-******fin O******
- 
-******<strong>******
-******Texte en gras.******
-******fin O******
- 
-******<style>******
-******Feuille de style (le plus souvent dans entre les balises <head> et </head>).******
-******fin O******
- 
-******<sub>******
-******Texte en indice.******
-******fin O******
- 
-******<sup>******
-******Texte en exposant.******
-******fin O******
- 
-******<table>******
-******Tableau.******
-******fin O******
-******attribut: ******
-******cols=x : Tableau composé de x colonnes.******
-******width=x%|y : Tableau large de x pourcent|de y pixels.******
-******border=x : Taille de la bordure en pixels.******
-******cellpadding=x : Espacement entre bordure et texte.******
-******cellspacing=x : Espacement entre les cellules.******
+Voici quelques-unes des balises les plus fréquemment utilisées :
 
-******<tbody>******
-******Regroupement de tableaux.******
-******fin F******
- 
-******<td>******
-******Nouvelle cellule dans un tableau (encadré par la balise <tr>).******
-******fin F******
-******attribut******
-******width="x%|y" : Cellule large de x pourcent|y pixels.******
-******align="center|left|right" : Le texte compris dans les cellules est centré|aligné à gauche|aligné à droite.******
-******colspan=x : x cellules à fusionner horizontalement.******
-******rowspan=x : x cellules à fusionner verticalement.******
-******bgcolor="couleur" : Couleur d'arrière-plan de la cellule.******
+<h1>, <h2>, <h3>, <h4>, <h5>, <h6>
+    Ces balises permetttent de définir des titres de différents niveaux : h1 pour les grands titres et h6 pour les titres des sections très spécifiques.
+<p>
+    La balise utilisée pour créer des paragraphes. Ces paragraphes sont généralement (automatiquement) séparés par des sauts de ligne.
+<a>
+    Cette balise est utilisée afin de créer des liens vers des ressources externes : une autre page web, un e-mail, une image, une autre section du document, etc. Les balises <a> contiennent le texte qui sera utilisé pour le lien, l'attribut href de cet élément est utilisé pour définir l'URL cible : <a href="url_cible">du texte qui sera lu par l'utilisateur</a>.
+<img>
+    Cette balise permet d'intégrer une image dans un document HTML. Voici un exemple d'utilisation : <img src="url/vers/mon/image.png" alt="Une description">
 
-******<textarea>******
-******Champ de saisie de plusieurs lignes.******
-******fin O******
-******attribut ******
-******name="nom" : Nom donné à la zone de texte.******
-******rows=x : Zone de texte de largeur x.******
-******cols=x : Zone de texte de longueur maximale x.******
+<div> et <span>
+    Ces balises n'ont pas de signification particulière, elles permettent simplement de séparer des sections d'un document. La plupart du temps, ces balises sont utilisées pour la mise en forme et le script (dont nous discuterons plus tard).
+<ul>, <ol> et <li>
+    Ces balises sont utilisées pour créer des listes. <ul> permet de définir une liste non-ordonnée et <ol> de définir une liste ordonnée. Pour chacune de ces listes, ce sera la balise  <li> qui permettra de définir un élément de la liste. Voici un exemple avec <ul> :
 
-******<tfoot>******
-******Regroupement de tableaux.******
-******fin F******
- 
-******<th>******
-******Cellule d'en-tête d'un tableau.******
-******fin F******
- 
-******<thead>******
-******Regroupement de tableaux.******
-******fin O******
- 
-******<title>******
-******Titre du document HTML (à insérer dans la balise <head>).******
-******fin O******
- 
-******<tr>******
-******Nouvelle ligne d'un tableau (encadré par la balise <table>).******
-******F******
-******height="x%|y" : Ligne large de x pourcent|y pixels.******
-******bgcolor="couleur" : Couleur d'arrière-plan de la ligne.******
-******<tt>******
-******Texte de type "machine à écrire".******
-******fin O******
- 
-******<u>******
-******Texte en souligné. (déconseillé)******
-******fin O******
- 
-******<ul>******
-******Liste non-numéroté (encadre la balise <li>).******
-******fin******
-******O******
- 
-******<var>******
-******Texte sous forme de variable.******
-******fin******
-******O******
- 
-******<wbr>******
-******Désactive temporairement la balise <nobr>.******
-******fin******
-******N******
- 
-******<xmp>******
-******Texte sous forme d'exemple (italique). (obsolète)  FIN O******
- 
+<ul>
+  <li>Café</li>
+  <li>Thé</li>
+  <li>Lait</li>
+</ul>
+
+N'hésitez pas à expérimenter avec ces balises. Dans les articles suivants, nous verrons comment intégrer des fichiers multimédias, des formulaires, des tableaux, etc. Dans tous les cas, vous pouvez faire vos propres tests avec n'importe quelle balise HTML. Assurez-vous de bien choisir la bonne balise pour ce que vous souhaitez faire : la sémantique des éléments HTML est très importante, notamment pour les moteurs de recherches qui analysent et classent votre site.
+Pédagogie active
+Section
+
+Cet article ne contient pas encore de matériau interactif. N'hésitez pas à contribuer.
+Aller plus loin
+Section
+
+Pour l'instant, nous avons vu quelques règles simples concernant les éléments et les balises HTML. Mais c'est bien connu, chaque règle a ses exceptions.
+Les balises « auto-fermantes » (ou balises vides)
+Section
+
+Nous avons vu précédemment qu'un élément HTML était composé de texte entre deux balises. Cependant, certaines balises ne contiennent pas de texte. L'exemple le plus simple est <img>. Le navigateur remplace la balise <img> avec l'image indiquée, ignorant le texte de l'élément. Pour cette raison, <img> n'a pas de balise fermante.
+
+Here some text before an image element
+  <img src="myImage.png" alt="">
+Here some text after an image element
+
+Note : Attention à ne pas mélanger les éléments et les balises. Parfois, une balise seule permet de définir un élément mais la plupart du temps, les balises fonctionnent par paires.
+Les éléments spéciaux
+Section
+
+En HTML, il existe deux éléments spéciaux qui n'ont pas de balise. Ces éléments sont essentiels pour tout document HTML.
+Le doctype
+
+Le doctype (pour « type de document ») est une déclaration formelle, placée au tout début d'un document HTML. Elle indique que le document est écrit avec du HTML standard. Le doctype se présente de cette façon :
+
+<!DOCTYPE html>
+
+Si vous ne commencez pas votre document par <!DOCTYPE html>, les navigateurs afficheront votre document en mode quirks. Le mode quirks est le mode utilisé par le navigateur pour afficher les documents anciens ou malformés, écrits dans les années 1990 lorsque HTML était peu (voire pas du tout) standardisé et que chaque navigateur gérait HTML à sa façon.
+Les commentaires
+
+Les commentaires sont des éléments très particuliers. Ce sont des notes que vous pouvez utiliser pour annoter votre code HTML . Le navigateur n'affichera pas ces commentaires dans la page web (cependant, le code source peut être lu par n'importe qui et les commentaires seront donc publics comme le reste de la page).
+
+En HTML, les commentaires sont écrits avec du texte contenu entre <!-- et -->
+
+<!-- Ceci est un commentaire. Il ne sera pas affiché dans le navigateur.-->
+
+Ce texte s'affichera dans le navigateur.
+
+Structure d'un document HTML
+Section
+
+La structure de base d'un document HTML est définie avec un ensemble de balises spéciales. Les éléments définis dans ces balises ne doivent pas apparaître plus d'une fois dans le document (excepté pour l'élément <title> ). Le navigateur gèrera les cas où ces éléments ne sont pas fournis (ce qui n'est pas conseillé).
+
+<html>
+    Cet élément définit la racine du document. Chaque document HTML ne contient qu'une racine. Tous les autres éléments doivent être placés dans cet élément.
+<head>
+    Cet élément définit la tête du document. Le navigateur n'affichera pas cet élément qui ne contient que des méta-données, dont le titre et des informations descriptives. Les navigateurs pourront utiliser ces méta-données pour améliorer l'ergonomie de la page (nous le verrons par la suite).
+<body>
+    Cet élément définit le corps du document. Il n'y a qu'un seul élément body dans un document HTML et celui-ci est toujours placé après la tête. L'utilisateur verra tout ce qui est placé dans cet élément.
+<title>
+    Cet élément définit le titre d'un document. Le titre est le seul élément HTML obligatoire et il est placé dans la tête. En effet, le titre est une des méta-données utilisée par le navigateur (il est utilisé pour le titre de la fenêtre, le titre de l'onglet et aussi dans les résultats d'un moteur de recherche).
+
+Formel ou valide ?
+
+Voici le document HTML formel le plus simple qu'on puisse écrire :
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Un document HTML formel</title>
+  </head>
+  <body>
+    <!-- Du contenu pour l'utilisateur ici -->
+  </body>
+</html>
+
+Si on retire les différentes balises optionnelles, on obtient alors le document HTML valide le plus simple qui puisse être écrit :
+
+<!DOCTYPE html>
+<title>Et voilà un tout petit document HTML</title>
+
+Bonne pratique : Nous vous recommandons d'utiliser la structure formelle. Si vous ne séparez pas clairement le contenu de <head> du contenu de <body>, il sera plus facile de commettre des erreurs qui entraîneront un comportement étrange du navigateur.
+Les éléments qui se chevauchent
+Section
+
+Pour finir notre aperçu sur les éléments HTML, précisons que les éléments peuvent être imbriqués mais ne peuvent pas se chevaucher.
+
+Comment faire se chevaucher des éléments ? Voici un exemple :
+
+<p>
+  le début de mon paragraphe
+    <strong>
+      du texte important
+</p>
+<p>
+      un deuxième paragraphe 
+    </strong>
+   et l'élément strong a été bouclé
+   juste avant
+</p>
+
+Dans l'exemple ci-dessus, l'élément strong chevauche ceux des paragraphes. Ceci est une erreur (qui n'est pas autorisée par HTML). Il faut plutôt écrire :
+
+<p>
+  mon paragraphe commence ici
+    <strong>
+      du texte important
+    </strong>
+</p>
+<p>
+    <strong>
+      un deuxième paragraphe 
+    </strong>
+  dont le début était important aussi
+</p>
+
+Dans des cas simples comme celui-ci, le navigateur pourra deviner ce qui était voulu mais généralement de telles erreurs pourront avoir des répercussions importantes (par exemple avec CSS ou JavaScript que nous verrons bientôt). Par exemple, si nous avions utilisé une balise <div> à la place des balises <p> et <strong> :
+
+<div>
+  le début de mon paragraphe
+    <div>
+      du texte important
+    </div>
+    <div>
+      un deuxième paragraphe 
+    </div>
+  la fin du paragraphe
+</div>
+
+Comment savoir si les éléments se chevauchent ou non ? C'est impossible car il n'y a plus de chevauchement mais une imbrication d'éléments div ! Attention donc si vous souhaitez maîtriser le comportement de vos futurs documents HTML.
+Vérifier le code HTML
+Section
+
+Une bonne pratique consiste à valider son code pour s'assurer qu'il est correct. Le meilleur outil pour cela est le validateur HTML du W3C. C'est un outil en ligne qui analyse votre document HTML et vous indique si celui-ci respecte les spécifications HTML. Si le document est invalide, le validateur fournira des indications quant aux erreurs qu'il a trouvées.
+
+Note : Étant donné la méthode utilisée par le validateur, il est préférable de se concentrer sur la première erreur relevée dans l'analyse. En effet, une seule erreur peut en déclencher d'autres en cascades. Si le résultat de l'analyse comporte une myriade d'erreurs, commencez par résoudre la première, cela permettra éventuellement de résoudre des erreurs suivantes.
+Prochaines étapes
+Section
+
+Grâce aux notions abordées dans cet article, vous devriez être en mesure d'écrire votre premier document HTML complet et d'obtenir une première version d'un site web fonctionnel.
+
+    Pour que cette page soit (plus) belle, vous pouvez lire l'article sur les propriétés CSS et comment les utiliser.
+    Pour savoir comment publier votre page web, vous pouvez lire comment transférer ses fichiers vers un serveur web.
