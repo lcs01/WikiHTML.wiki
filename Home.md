@@ -81,3 +81,32 @@ Commentaires
 JS : 
 
 back : exemple : connexion
+
+
+HTML 
+
+Flex 
+Align-content : 
+flex-start : Les lignes sont amassées dans le haut du conteneur.
+    • flex-end: Les lignes sont amassées dans le bas du conteneur.
+    • center : Les lignes sont amassées dans le centre vertical du conteneur.
+    • space-between : Les lignes s'affichent avec un espace égal entre eux.
+    • space-around : Les lignes s'affichent avec un espace égal autour d'eux.
+    • stretch : Les lignes sont étirées pour s'adapter au conteneur.
+
+justify-content
+    • align-items
+    • flex-direction
+    • order
+    • align-self
+    • flex-wrap
+    • flex-flow
+    • align-content
+
+
+Grid : 
+
+video : 
+type mime : 
+
+responsive : 
