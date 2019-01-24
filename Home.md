@@ -67,3 +67,17 @@ fin <case3>
 fin <body>
 <script >JS  fin </script>
 }
+
+CSS : 
+coté graphique 
+Feuilles de style en cascade — Wikipédia
+
+https://fr.wikipedia.org/wiki/Feuilles_de_style_en_cascade
+
+Commentaires
+À propos de ce résultat
+
+
+JS : 
+
+back : exemple : connexion
