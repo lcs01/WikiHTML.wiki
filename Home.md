@@ -31,12 +31,12 @@ Balises de base :
 
  - div : 
 
-Nom attribué 
-différence class / id :
-refacto ? 
+ - Nom attribué 
+ - différence class / id :
+ - refacto ? 
  
 
-balise : chaque élément est à l’intérieur de balises
+ - balise : chaque élément est à l’intérieur de balises
 
  - span ne va pas a la ligne (ne se voit pas , tag un mot) 
 
@@ -58,19 +58,19 @@ balise : chaque élément est à l’intérieur de balises
 
 
 
-   - validateur W3C ? 
+  - validateur W3C ? 
 
  - HTML : STRUCTURE DU SITE / FRONT 
 
 
-Figure = utiliser thinkoption 
+ - Figure = utiliser thinkoption 
 
-control Maj A = mettre le paragraphe en commentaire 
-control A = selectionner tout le paragraphe 
+ - control Maj A = mettre le paragraphe en commentaire 
+ - control A = selectionner tout le paragraphe 
 
-héritage SASS : 
-@extend nom de variable : 
-Doctype : ???
+ - héritage SASS : 
+ - @extend nom de variable : 
+ - Doctype : ???
 
 ----------------------------------------------------------------------------------------------------------------------
 
