@@ -45,11 +45,8 @@ Il y a des balises auto-fermantes comme img
 
  - row : 
 
- - section : 
-
  - main : mieux pour le réferecement , la section est dans le main, pas la navbar, pas les élements qui se repetent : les contenus uniques par pages 
 
- - aside :  barre de navigation sur le coté 
 
  - footer  
 
@@ -101,6 +98,8 @@ Il y a des balises auto-fermantes comme img
 
   - le zoning : du plus large au plus petit 
 
+  - aside :  barre de navigation sur le coté 
+ 
   - validateur W3C ? 
 
  - HTML : STRUCTURE DU SITE / FRONT 
@@ -123,19 +122,19 @@ Il y a des balises auto-fermantes comme img
 ----------------------------------------------------------------------------------------------------------------------
 
 
+
+
+----------------------------------------------------------------------------------------------------------------------
+
+                                     Le référencement
+
+----------------------------------------------------------------------------------------------------------------------
  
 video : 
 type mime : 
 
 responsive : 
 
-
-
-----------------------------------------------------------------------------------------------------------------------
-
-
-
----------------------------------------------------------------------------------------------------------------------- 
 
 
 CSS : 
