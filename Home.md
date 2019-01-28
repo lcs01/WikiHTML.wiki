@@ -15,6 +15,11 @@ HTML : L’HyperText Markup Language, généralement abrégé HTML, est le langa
 
  - id (sur un seul élement , unique sur une page)  : plutot JS 
 
+ -  ni 2 id ni 2 class a l'intérieur d'une meme balise 
+  
+ - div : peut appartenir a plusieurs 
+
+
 
  - doctype 
  
@@ -72,7 +77,6 @@ HTML : L’HyperText Markup Language, généralement abrégé HTML, est le langa
 
 
 
-
   - validateur W3C ? 
 
  - HTML : STRUCTURE DU SITE / FRONT 
@@ -87,35 +91,13 @@ HTML : L’HyperText Markup Language, généralement abrégé HTML, est le langa
  - @extend nom de variable : 
  - Doctype : ???
 
+ 
+video : 
+type mime : 
+
+responsive : 
+
 ----------------------------------------------------------------------------------------------------------------------
-
- - <head> importe les bibliotèques, les frameworks, et l'utilisation de CSS 
-fin </head> 
-
-----------------------------------------------------------------------------------------------------------------------
-<body> // modifie tout ce qu’il y a à l’intérieur de ces balises 
-
-tu classe tout dans des cases 
-
-
-chaque nom de case peut être utiliser dans le CSS et le JS
-<case 1 >  // modifie img video text1 mais
-img
-video
-texte  1
-<case 2> // ne modifie que la partie texte2 
-texte 2
-fin </case 2>
-fin </case 1> 
-
-<case 3> // contient le footer : bas de page // ne modifie que le footer (case 3) (logo1/logo2) 
-logo1(img)
-logo2(img)
-
-fin <case3>
-fin <body>
-<script >JS  fin </script>
-}
 
 
 
@@ -137,30 +119,5 @@ JS :
 back : exemple : connexion
 
 
-HTML 
-
-Flex 
-Align-content : 
-flex-start : Les lignes sont amassées dans le haut du conteneur.
-    • flex-end: Les lignes sont amassées dans le bas du conteneur.
-    • center : Les lignes sont amassées dans le centre vertical du conteneur.
-    • space-between : Les lignes s'affichent avec un espace égal entre eux.
-    • space-around : Les lignes s'affichent avec un espace égal autour d'eux.
-    • stretch : Les lignes sont étirées pour s'adapter au conteneur.
-
-justify-content
-    • align-items
-    • flex-direction
-    • order
-    • align-self
-    • flex-wrap
-    • flex-flow
-    • align-content
-
 
 Grid : 
-
-video : 
-type mime : 
-
-responsive : 
