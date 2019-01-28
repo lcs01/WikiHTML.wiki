@@ -1,8 +1,8 @@
-Welcome to the WikiHTML wiki!
+eWelcome to the WikiHTML wiki!
 
 HTML : L’HyperText Markup Language, généralement abrégé HTML, est le langage de balisage conçu pour représenter les pages web. C’est un langage permettant d’écrire de l’hypertexte, d’où son nom CSS :+1: 
 
-validateur W3C ? 
+ - validateur W3C ? 
 
  - HTML : STRUCTURE DU SITE / FRONT 
 
@@ -50,17 +50,32 @@ refacto ?
 
 balise : chaque élément est à l’intérieur de balises
 
+ - span ne va pas a la ligne (ne se voit pas , tag un mot) 
+
+ - p va à la ligne 
+
+ - les liens : très important pour le référencement , ils doivent avoir un titre et attribut href 
+ 
+  href indique la référence , title fait un popup (ne pas oublier de le mettre) , il est impossible qu'un navigateur n'affiche pas un lien , que les images
+
+
+ - Lien absolu : avec le https, interne 
+ 
+ - Lien relatif : va chercher une source externe 
 
 
 Doctype : ???
 
-<head> importe les bibliotèques, les frameworks, et lutilisation de CSS 
+----------------------------------------------------------------------------------------------------------------------
+
+ - <head> importe les bibliotèques, les frameworks, et l'utilisation de CSS 
 fin </head> 
 
-
+----------------------------------------------------------------------------------------------------------------------
 <body> // modifie tout ce qu’il y a à l’intérieur de ces balises 
 
 tu classe tout dans des cases 
+
 
 chaque nom de case peut être utiliser dans le CSS et le JS
 <case 1 >  // modifie img video text1 mais
@@ -80,6 +95,11 @@ fin <case3>
 fin <body>
 <script >JS  fin </script>
 }
+
+
+
+---------------------------------------------------------------------------------------------------------------------- 
+
 
 CSS : 
 coté graphique 
