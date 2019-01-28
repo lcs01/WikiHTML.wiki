@@ -60,6 +60,7 @@ balise : chaque élément est à l’intérieur de balises
 
   -   a # , faire des encres avec les balises a.  : http://41mag.fr/liste-des-balises-html5/balise-a-html5-lien 
   
+  - Une encre : tres important 
 
 
  - Lien absolu : avec le https, interne 
