@@ -11,9 +11,9 @@ HTML : L’HyperText Markup Language, généralement abrégé HTML, est le langa
 
  Différence class et id : 
 
- - class ( peut etre appelé sur plusieurs élement )  
+ - class ( peut etre appelé sur plusieurs élement )  l'intéret d'une classe c'est qu'elle est  réutilisable 
 
- - id (sur un seul élement , unique sur une page)  
+ - id (sur un seul élement , unique sur une page)  : plutot JS 
 
 
  - doctype 
