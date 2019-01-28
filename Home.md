@@ -6,6 +6,12 @@ HTML : L’HyperText Markup Language, généralement abrégé HTML, est le langa
 Balises de base : 
 
 
+ Différence class et id : 
+
+ - class ( peut etre appelé sur plusieurs élement )  
+
+ - id (sur un seul élement , unique sur une page)  
+
 
  - doctype 
  
