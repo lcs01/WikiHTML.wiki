@@ -1,0 +1,1 @@
+Un doctype est une instruction au début des documents SGML et XML spécifiant sa DTD : les règles de sa syntaxe
