@@ -52,7 +52,9 @@ Balises de base :
 
  - img elle est auto-fermante, elle a une seule balise, il y a pas de contenu autre que l'image a y mettre. la taille dans l'html pour les balises img a mettre dans le html pour le référencement. 
  
- - buttons  : 
+ - buttons  
+ 
+ -  les listes html : ul , li 
 
 
  - Lien absolu : avec le https, interne 
