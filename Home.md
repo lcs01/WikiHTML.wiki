@@ -3,8 +3,11 @@ revenir au sommaire : https://github.com/lcs01/Wiki-Sommaire/wiki
 HTML : L’HyperText Markup Language, généralement abrégé HTML, est le langage de balisage conçu pour représenter les pages web. C’est un langage permettant d’écrire de l’hypertexte, d’où son nom CSS :+1: 
 
 
-Balises de base : 
+----------------------------------------------------------------------------------------------------------------------
 
+                                              Balises de base 
+
+----------------------------------------------------------------------------------------------------------------------
 
  Différence class et id : 
 
