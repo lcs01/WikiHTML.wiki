@@ -42,7 +42,13 @@ Arbre genealogique :
 
  - section : 
 
- - main :
+ - main : 
+
+ - aside :  barre de navigation sur le coté 
+
+ - footer  
+
+ mdnmozillla W3C school 
 
 
  - div : 
