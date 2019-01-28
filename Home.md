@@ -2,6 +2,7 @@ revenir au sommaire : https://github.com/lcs01/Wiki-Sommaire/wiki
 
 HTML : L’HyperText Markup Language, généralement abrégé HTML, est le langage de balisage conçu pour représenter les pages web. C’est un langage permettant d’écrire de l’hypertexte, d’où son nom CSS :+1: 
 
+Arbre genealogique : 
 
 ----------------------------------------------------------------------------------------------------------------------
 
@@ -13,9 +14,10 @@ HTML : L’HyperText Markup Language, généralement abrégé HTML, est le langa
 
  - class ( peut etre appelé sur plusieurs élement )  l'intéret d'une classe c'est qu'elle est  réutilisable 
 
- - id (sur un seul élement , unique sur une page)  : plutot JS 
+ - id (sur un seul élement , unique sur une page)  : plutot JS / erreur de débutant : trop id 
 
  -  ni 2 id ni 2 class a l'intérieur d'une meme balise 
+ 
   
  - div : peut appartenir a plusieurs 
 
@@ -23,7 +25,7 @@ HTML : L’HyperText Markup Language, généralement abrégé HTML, est le langa
 
  - doctype 
  
- - html 
+ - html  est le parent du title 
 
  - body 
 
@@ -71,6 +73,11 @@ HTML : L’HyperText Markup Language, généralement abrégé HTML, est le langa
  -  les listes html : ul , li 
 
 
+----------------------------------------------------------------------------------------------------------------------
+
+                                                 HTML 5 
+
+----------------------------------------------------------------------------------------------------------------------
  - Lien absolu : avec le https, interne 
  
  - Lien relatif : va chercher une source externe 
@@ -90,6 +97,9 @@ HTML : L’HyperText Markup Language, généralement abrégé HTML, est le langa
  - héritage SASS : 
  - @extend nom de variable : 
  - Doctype : ???
+
+
+
 
  
 video : 
