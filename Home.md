@@ -42,7 +42,7 @@ Arbre genealogique :
 
  - section : 
 
- - main : 
+ - main : mieux pour le réferecement , la section est dans le main, pas la navbar, pas les élements qui se repetent : les contenus uniques par pages 
 
  - aside :  barre de navigation sur le coté 
 
