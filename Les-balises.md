@@ -78,6 +78,8 @@ Il y a des balises auto-fermantes comme img
  
  -  les listes html : ul , li 
 
+ - textarea 
+
 
 
 
