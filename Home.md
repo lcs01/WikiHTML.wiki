@@ -2,9 +2,10 @@ Welcome to the WikiHTML wiki!
 
 HTML : L’HyperText Markup Language, généralement abrégé HTML, est le langage de balisage conçu pour représenter les pages web. C’est un langage permettant d’écrire de l’hypertexte, d’où son nom CSS :+1: 
 
+validateur W3C ? 
 
+ - HTML : STRUCTURE DU SITE / FRONT 
 
-HTML 
 
 Figure = utiliser thinkoption 
 
@@ -14,21 +15,33 @@ control A = selectionner tout le paragraphe
 héritage SASS : 
 @extend nom de variable : 
 
-
-HTML 
-
-doctype : 
-
-body :
-
-row : 
-
-section : 
-
-main :
+Balises de base : 
 
 
-div : 
+
+ - doctype 
+ 
+ - html 
+
+ - body 
+
+ - h1 (h2 (sous titre),h3 (sous titre des sous-titres..) trés important pour le référencement , hierarchie des articles, 1 seul par page. Mettre le mot le plus important dans le h1.
+ 
+ - head 
+
+ - title 
+
+
+ - Référencement : 
+
+ - row : 
+
+ - section : 
+
+ - main :
+
+
+ - div : 
 
 Nom attribué 
 différence class / id :
@@ -37,7 +50,7 @@ refacto ?
 
 balise : chaque élément est à l’intérieur de balises
 
-html : STRUCTURE DU SITE / FRONT 
+
 
 Doctype : ???
 
