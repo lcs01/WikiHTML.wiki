@@ -73,6 +73,8 @@ Arbre genealogique :
  -  les listes html : ul , li 
 
 
+
+
 ----------------------------------------------------------------------------------------------------------------------
 
                                                         HTML 5 
@@ -82,7 +84,11 @@ Arbre genealogique :
  
  - Lien relatif : va chercher une source externe 
 
+ - section il peut y en avoir plusieurs 
 
+ - header différent de head , apporte des infos sur l'élement pas sur le style 
+
+  - le zoning : du plus large au plus petit 
 
   - validateur W3C ? 
 
@@ -107,6 +113,8 @@ type mime :
 
 responsive : 
 
+
+
 ----------------------------------------------------------------------------------------------------------------------
 
 
@@ -127,6 +135,7 @@ Commentaires
 JS : 
 
 back : exemple : connexion
+
 
 
 
