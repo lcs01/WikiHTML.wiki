@@ -10,6 +10,11 @@ Arbre genealogique :
 
 ----------------------------------------------------------------------------------------------------------------------
 
+
+Il y a des balises auto-fermantes comme img
+
+
+
  Différence class et id : 
 
  - class ( peut etre appelé sur plusieurs élement )  l'intéret d'une classe c'est qu'elle est  réutilisable 
