@@ -58,6 +58,9 @@ balise : chaque élément est à l’intérieur de balises
  
   href indique la référence , title fait un popup (ne pas oublier de le mettre) , il est impossible qu'un navigateur n'affiche pas un lien , que les images
 
+  -  <a>  # , faire des encres avec les balises a.  : http://41mag.fr/liste-des-balises-html5/balise-a-html5-lien 
+  
+
 
  - Lien absolu : avec le https, interne 
  
