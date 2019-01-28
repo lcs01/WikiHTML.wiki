@@ -20,7 +20,7 @@ Balises de base :
  - title 
 
 
- - Référencement : 
+ - Référencement : h1 , title, img, liens absolus. 
 
  - row : 
 
@@ -49,6 +49,10 @@ Balises de base :
   -   a # , faire des encres avec les balises a.  : http://41mag.fr/liste-des-balises-html5/balise-a-html5-lien 
   
   - Une encre : tres important 
+
+ - img elle est auto-fermante, elle a une seule balise, il y a pas de contenu autre que l'image a y mettre. la taille dans l'html pour les balises img a mettre dans le html pour le référencement. 
+ 
+ - buttons  : 
 
 
  - Lien absolu : avec le https, interne 
